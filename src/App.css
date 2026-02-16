@@ -3,16 +3,8 @@
   margin: 0 auto;
   padding: 2rem;
   text-align: center;
+ 
 }
-
-/*.app {
-  height: 100vh;
-  width: 100vw;
-  background: linear-gradient(135deg, #fffeff, #cc0cb9);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}*/
 
 .app.login-containerlabel{
   cursor: pointer;
@@ -20,21 +12,13 @@
   .app .login-container,
   .app .signup-container 
   {
-   /* background: linear-gradient(to bottom, #6a1487, #e3dde4);
-    border-radius: 10px;
-    width: 400px;
-    padding: 20px;
-    box-shadow: 0 10px 20px #190c0c;
-    display:flex;
-    flex-direction: column;
-  }*/
-    background: rgba(2, 6, 23, 0.9);
-  padding: 30px 40px;
+  background: linear-gradient( #520c69, #242222);
+  padding: 40px 40px;
   border-radius: 12px;
-  width: 320px;
+  width: 400px;
   text-align: center;
   color: #e5e7eb;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6);
 }
 .app .login-container h2,
   .app .signup-container h2
@@ -44,7 +28,7 @@
 
   .app{
     height: 100%;
-    background: linear-gradient(to bottom, #fcfdff, #c732e8);
+    background: linear-gradient(to bottom, #fcfdff, #ffffff);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -104,12 +88,13 @@
     border: none;
     height: 40px;
     background: #faf8f8;
-    color: rgb(12, 9, 9);
+    color: rgb(0, 0, 0);
     border-radius: 10px;
 }
 .app .login-container button:hover,
 .app .signup-container button:hover
 {
     cursor: pointer;
-    background: #242222;
+    background: #3e0e52;
+    color: #f2f2f2;
 }
